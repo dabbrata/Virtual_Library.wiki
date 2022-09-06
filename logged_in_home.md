@@ -1,0 +1,1 @@
+![logged_in_home](https://github.com/dabbrata/Virtual_Library/blob/master/website_interface_images/logged_in_home.png)
