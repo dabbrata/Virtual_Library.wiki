@@ -1,0 +1,1 @@
+![admin_page](https://github.com/dabbrata/Virtual_Library/blob/master/website_interface_images/admin.png)
