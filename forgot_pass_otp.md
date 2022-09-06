@@ -1,0 +1,1 @@
+![forgot_pass_otp](https://github.com/dabbrata/Virtual_Library/blob/master/website_interface_images/forgot_otp.png)
