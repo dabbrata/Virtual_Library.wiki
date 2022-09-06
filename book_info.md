@@ -1,0 +1,1 @@
+![book_info_page](https://github.com/dabbrata/Virtual_Library/blob/master/website_interface_images/book_info.png)
